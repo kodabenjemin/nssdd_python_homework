@@ -1,0 +1,6 @@
+mediapipe>=1.1.0
+numpy>=2.0.0
+opencv-contrib-python>=5.0.0.0
+Flask>=3.0.0
+flask-sock>=0.7.0
+simple-websocket>=1.1.0

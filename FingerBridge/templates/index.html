@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>FingerBridge</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="menu" id="menu">
+    <div class="menu-inner">
+      <h1>FingerBridge</h1>
+      <p class="credit">produced by 你说的都队</p>
+      <button class="start-btn" id="btnStart">开始游戏</button>
+      <div class="level-buttons hidden" id="levelButtons"></div>
+      <p class="menu-error hidden" id="menuError"></p>
+    </div>
+  </main>
+
+  <section class="game hidden" id="gameScreen">
+    <div class="stage" id="stage">
+      <canvas id="game" width="1280" height="720"></canvas>
+      <video class="capture-video" id="camera" playsinline muted></video>
+
+      <button class="back-btn" id="btnBack" title="返回主界面">←</button>
+
+      <div class="hud">
+        <span id="timer">00:00</span>
+        <span class="stars" id="starCount">★ 0/1</span>
+      </div>
+
+      <div class="controls">
+        <div class="slots" id="slots"></div>
+        <button class="primary" id="btnRelease" disabled>释放</button>
+        <button class="ghost" id="btnReset">重置</button>
+      </div>
+
+      <div class="toast" id="toast"></div>
+      <div class="countdown hidden" id="countdown"><span id="countdownNum">3</span></div>
+      <div class="flash" id="flash"></div>
+
+      <section class="overlay hidden" id="resultScreen">
+        <div class="result-panel">
+          <div class="result-stars" id="resultStars">★</div>
+          <h2 id="resultTitle">过关</h2>
+          <p id="resultStats"></p>
+          <div class="result-actions">
+            <button class="primary" id="btnNext">下一关</button>
+            <button class="ghost" id="btnMenu">回到主界面</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
